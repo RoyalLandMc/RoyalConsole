@@ -1,0 +1,20 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'ir.royalland.console'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'ir.royalland.console'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '0.2.3-mobile.1'
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    packaging { resources { excludes += ['META-INF/DEPENDENCIES', 'META-INF/LICENSE*', 'META-INF/NOTICE*', 'META-INF/versions/**'] } }
+}
+dependencies {
+    implementation 'androidx.webkit:webkit:1.12.1'
+    implementation 'com.github.mwiede:jsch:2.27.7'
+    implementation 'org.bouncycastle:bcprov-jdk18on:1.80'
+    implementation 'org.yaml:snakeyaml:2.3'
+}
